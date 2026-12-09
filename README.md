@@ -1,0 +1,2 @@
+# Recommendation-Engine-User-Based-Collaborative-Filtering
+Implementation of a User-Based Collaborative Filtering Recommendation System using Python. This project identifies similar users based on their preferences and generates personalized recommendations using similarity metrics such as Cosine Similarity and Pearson Correlation. Recommendation generation, and model evaluation using real-world datasets.
